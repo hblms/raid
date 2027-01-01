@@ -2,6 +2,7 @@
 
 Models, pictures and sounds were changed and fitted to the game.
 
+- "P51" by manilov.ap, https://sketchfab.com/3d-models/11a78cd198c443969e8d741605d4e04f, CC Attribution
 - "M4A1 Carbine" by MrM0lten, https://sketchfab.com/3d-models/9bb8f18ad94d4b468e447a2d43bd08b9, CC Attribution
 - "AK-47  - Game Ready Assault Rifle Weapon" by billyjackman3d, https://sketchfab.com/3d-models/dc58144409534abbb60970638d171f9f, CC Attribution
 - "RPG 7 ( Free Model )" by javadbayat, https://sketchfab.com/3d-models/99c0af8a1803490a86edc48cd3bfc700, CC Attribution
